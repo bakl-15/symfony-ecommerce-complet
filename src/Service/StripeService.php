@@ -24,7 +24,7 @@ class StripeService{
   }
 
     public function getPayment($user, Cart $cart ){
-      Stripe::setApiKey('sk_test_51JyIe0GMvscxMydyBQQtj0zx0ibWBp6rMhAmdWEXhyrDiAUMpQvjQX3q83BIOCqtsWp65j8diNzF9uYGLP6ld2Hm007bijHw9a');
+      Stripe::setApiKey('');
     
  
      $order =  $this->orderManager->createOrder($cart);
